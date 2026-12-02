@@ -2,7 +2,9 @@
 
 Ritify is a Flutter music player supporting YouTube Music discovery, live song search and streaming, a local favorites library, and offline playback for audio files imported from device storage.
 
-## Features
+[Download APK](https://github.com/ritikofficial787-cpu/ritify/releases/download/v1.0.0/app-release.apk)
+
+## Feature
 
 - **Explore & Live Search**: Browse YouTube Music home recommendations ("Made for you") and search for songs, artists, and albums with debounced live search as you type.
 - **Audio Streaming & Playback Queue**: Stream audio tracks with automatic stream resolution and caching, a persistent mini-player, a full-screen Now Playing view with seek controls, previous/next queue navigation, and automatic advancement to the next track.
