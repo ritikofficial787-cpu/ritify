@@ -34,10 +34,10 @@
 <div align="center">
 <table>
   <tr>
-    <td><img src="img1.png" width="200"/></td>
-    <td><img src="img2.png" width="200"/></td>
-    <td><img src="img3.png" width="200"/></td>
-    <td><img src="img4.png" width="200"/></td>
+    <td><img src="img1.jpeg" width="200"/></td>
+    <td><img src="img2.jpeg" width="200"/></td>
+    <td><img src="img3.jpeg" width="200"/></td>
+    <td><img src="img%204.jpeg" width="200"/></td>
   </tr>
   <tr align="center">
     <td>Home / Discover</td>
@@ -48,7 +48,9 @@
 </table>
 </div>
 
-> Place `img1.png`–`img4.png` in the repo root (or update the paths above to wherever you keep them, e.g. `screenshots/img1.png`).
+> Your repo already has `img1.jpeg`, `img2.jpeg`, `img3.jpeg` and `img 4.jpeg` in the root, so the paths above point straight at them.
+>
+> ⚠️ **Rename `img 4.jpeg` to `img4.jpeg`** (remove the space) if you can — spaces in filenames are a common source of broken image links on GitHub and in other tools. I've used `img%204.jpeg` (URL-encoded space) above as a workaround so it renders either way, but a plain rename is more reliable long-term.
 
 ## ✨ Features
 
@@ -114,7 +116,7 @@ flutter test
 
 ## ⬇ Download
 
-[**Download the latest APK**](https://github.com/ritikofficial787-cpu/ritify/releases/download/v1.0.0/app-release.apk) <!-- replace # with your release link -->
+[**Download the latest APK**](https://github.com/ritikofficial787-cpu/ritify/releases/download/v1.0.0/app-release.apk)) <!-- replace # with your release link -->
 
 ## 📜 Notes & Third-Party Notices
 
