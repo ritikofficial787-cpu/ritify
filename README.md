@@ -2,13 +2,18 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ritify&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=Stream.%20Search.%20Save%20Offline.&descAlignY=65&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=1DB954&center=true&vCenter=true&width=600&lines=A+Flutter+music+player+built+for+YouTube+Music;Live+search+%7C+Streaming+%7C+Offline+library;Dark+%26+Light+themes+with+persistent+prefs" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=1DB954&center=true&vCenter=true&width=700&lines=A+Flutter+music+player+built+for+YouTube+Music;Live+search+%7C+Streaming+%7C+Offline+library;Dark+%26+Light+themes+with+persistent+prefs;Built+with+AI-assisted+dev+%2B+reverse-engineered+APIs" alt="Typing SVG" />
 
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
   <img src="https://img.shields.io/badge/Material%203-757575?style=for-the-badge&logo=materialdesign&logoColor=white" />
   <img src="https://img.shields.io/badge/platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Built%20with-AI%20Assisted%20Dev-blueviolet?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Powered%20by-Reverse%20Engineered%20API-orange?style=for-the-badge&logo=hackthebox&logoColor=white" />
 </p>
 
 <p>
@@ -71,6 +76,16 @@
 | **Tooling & Icons** | `cupertino_icons`, `flutter_lints` |
 
 > ℹ️ Double-check the exact package names/versions against your `pubspec.yaml` — a couple of entries above were reconstructed from a screenshot and may need a small correction.
+
+## 🤖 AI-Assisted Development & Reverse Engineering
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=800&color=FF8C00&center=true&vEenter=true&width=650&lines=No+official+YouTube+Music+API+%E2%80%94+so+we+reverse-engineered+it;AI+tools+helped+scaffold%2C+debug%2C+and+refine+the+Dart+client;Endpoints+%26+signatures+traced+from+the+official+web+client" alt="Typing SVG" />
+</div>
+
+- **Reverse-engineered API layer** — YouTube Music has no public developer API, so stream resolution, search, and home-feed data are obtained by replicating the requests the official web client makes (via `youtube_explode_dart` and custom request/response handling), then parsing the responses into app models.
+- **AI-assisted development** — Large parts of this project (API client structure, error handling, UI boilerplate, and debugging of streaming edge cases) were built with help from AI coding tools, then reviewed and refined by hand.
+- **Why this matters** — Because the integration isn't an official API, endpoints and response formats can change without notice (see [Notes & Third-Party Notices](#-notes--third-party-notices)). Contributions that keep the reverse-engineered layer resilient to upstream changes are especially welcome.
 
 ## ⚙️ Installation
 
