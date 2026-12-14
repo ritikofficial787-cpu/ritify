@@ -30,11 +30,11 @@
 
 ---
 
-## 📖 About
+##  About
 
 **Ritify** is a Flutter music player supporting YouTube Music discovery, live song search and streaming, a local favorites library, and offline playback for audio files imported from device storage.
 
-## 📸 Screenshots
+##  Screenshots
 
 <div align="center">
 <table>
@@ -55,9 +55,9 @@
 
 > Your repo already has `img1.jpeg`, `img2.jpeg`, `img3.jpeg` and `img 4.jpeg` in the root, so the paths above point straight at them.
 >
-> ⚠️ **Rename `img 4.jpeg` to `img4.jpeg`** (remove the space) if you can — spaces in filenames are a common source of broken image links on GitHub and in other tools. I've used `img%204.jpeg` (URL-encoded space) above as a workaround so it renders either way, but a plain rename is more reliable long-term.
+>  **Rename `img 4.jpeg` to `img4.jpeg`** (remove the space) if you can — spaces in filenames are a common source of broken image links on GitHub and in other tools. I've used `img%204.jpeg` (URL-encoded space) above as a workaround so it renders either way, but a plain rename is more reliable long-term.
 
-## ✨ Features
+##  Features
 
 - **Explore & Live Search** — Browse YouTube Music home recommendations ("Made for you") and search for songs, artists, and albums with debounced live search as you type.
 - **Audio Streaming & Playback Queue** — Stream audio tracks with automatic stream resolution and caching, a persistent mini-player, a full-screen Now Playing view with seek controls, previous/next queue navigation, and automatic advancement to the next track.
@@ -65,7 +65,7 @@
 - **Offline Audio Library** — Import audio files you own from device storage into the app's private storage for offline playback and management.
 - **Appearance & Settings** — Switch between dark and light themes with persistent preferences.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Category | Packages |
 |---|---|
@@ -75,9 +75,9 @@
 | **Storage & Files** | `path_provider`, `path`, `permission_handler` |
 | **Tooling & Icons** | `cupertino_icons`, `flutter_lints` |
 
-> ℹ️ Double-check the exact package names/versions against your `pubspec.yaml` — a couple of entries above were reconstructed from a screenshot and may need a small correction.
+>  Double-check the exact package names/versions against your `pubspec.yaml` — a couple of entries above were reconstructed from a screenshot and may need a small correction.
 
-## 🤖 AI-Assisted Development & Reverse Engineering
+##  AI-Assisted Development & Reverse Engineering
 
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=800&color=FF8C00&center=true&vEenter=true&width=650&lines=No+official+YouTube+Music+API+%E2%80%94+so+we+reverse-engineered+it;AI+tools+helped+scaffold%2C+debug%2C+and+refine+the+Dart+client;Endpoints+%26+signatures+traced+from+the+official+web+client" alt="Typing SVG" />
@@ -87,7 +87,7 @@
 - **AI-assisted development** — Large parts of this project (API client structure, error handling, UI boilerplate, and debugging of streaming edge cases) were built with help from AI coding tools, then reviewed and refined by hand.
 - **Why this matters** — Because the integration isn't an official API, endpoints and response formats can change without notice (see [Notes & Third-Party Notices](#-notes--third-party-notices)). Contributions that keep the reverse-engineered layer resilient to upstream changes are especially welcome.
 
-## ⚙️ Installation
+##  Installation
 
 ### Prerequisites
 
@@ -115,7 +115,7 @@ cd ritify
 flutter pub get
 ```
 
-## ▶️ How to Run
+##  How to Run
 
 Run the app on a connected device or emulator:
 
@@ -129,17 +129,17 @@ Run the test suite:
 flutter test
 ```
 
-## ⬇ Download
+##  Download
 
 [**Download the latest APK**](https://github.com/ritikofficial787-cpu/ritify/releases/download/v1.0.0/app-release.apk)) <!-- replace # with your release link -->
 
-## 📜 Notes & Third-Party Notices
+##  Notes & Third-Party Notices
 
 - Imported offline audio is copied into the app's private storage and is **not** uploaded or downloaded from YouTube. App metadata is stored in platform preferences.
 - YouTube Music access and playback depend on YouTube's services and may change without notice. Use is subject to YouTube's terms and regional availability.
 - See `THIRD_PARTY_NOTICES.md` for third-party dependency license notices.
 
-## 👤 Author
+##  Author
 
 **Ritik Singh**
 GitHub: [@Ritik-Singh](https://github.com/Ritik-Singh)
